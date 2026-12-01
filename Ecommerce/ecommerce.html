@@ -3,7 +3,8 @@
 
 <head>
   <meta charset="UTF-8">
-  <title>Ecommerce Website</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ecommerce Website</title> 
   <link rel="stylesheet" href="ecommerce.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -22,7 +23,7 @@
           <img src="icons/goofylady.png" alt="" class="logo-person">
         </div>
         <nav>
-          <ul>
+          <ul id="MenuItems">
             <li><a href="">Home</a></li>
             <li><a href="">Products</a></li>
             <li><a href="">About</a></li>
@@ -30,14 +31,16 @@
             <li><a href="">Account</a></li>
           </ul>
         </nav>
+        <button class="menu-icon" onclick="menutoggle()">
+          <img src="icons/hamburger-menu-icon.svg" alt="" >
+        </button>
         <div class="cart-box">
-          <button class="cartbtn">
-            <img src="icons/carticon2.png" alt="" class="carticon">
-          </button>
-          <div class="cart-tooltip">
-            Add to Cart
-          </div>
+        <button class="cartbtn" aria-label="Add to Cart" aria-describedby="cart-tip">
+          <img src="icons/carticon2.png" alt="" class="carticon">
+        </button>
+        <div class="cart-tooltip" id="cart-tip" role="tooltip">Add to Cart
         </div>
+      </div>
       </div>
       <div class="row">
         <div class="col-2">
@@ -260,10 +263,10 @@
             <img src="products/Wristwatch.png" class="offer-img">
           </div>
           <div class="col-2">
-            <p> Exclusively Available on Redstore</p>
+            <p> Exclusively Available on Lc Store</p>
             <h1> Smart Band 4</h1>
             <small>
-              The Mi Smart Band 4 features a 39.9% larger (than Mi Band 3) AMOLED color full-touch display with adjustable brightness, so everything is clear as can be.
+              The Lc Smart Band 4 features a 39.9% larger (than Lc Band 3) Light brown color analog watch with clear white background, so everything is clear as it should be.
             </small>
             <a href="" class="buy-now-btn">Buy Now &#8594;</a>
           </div>
@@ -347,8 +350,8 @@
           <h3> Download Our App</h3>
           <p>Download our App for Android and IOS mobile app</p>
           <div class=".app-logo">
-            <img src="icons/Playstore.png" alt="">
-          <img src="icons/Appleicon-nobg.png" alt="">
+            <img src="icons/Playstore.png" alt="" class="icon">
+          <img src="icons/whiteappleicon.png" alt="" class="icon">
         </div>
         </div>
         <div class="footer-col-2">
@@ -373,12 +376,26 @@
             <li>Twitter</li>
             <li>Tiktok</li>
           </ul>
-          
         </div>
       </div>
+      <hr>
+      <p class="copyright">Copyright 2026 - lizdam commerce template</p>
     </div>
   </div>
+  <!-- js for toggle menu -->
+   <script>
+    var MenuItems = document.getElementById("MenuItems");
+    MenuItems.style.maxHeight = "0px";
+    function menutoggle(){
+      if(MenuItems.style.maxHeight == "0px") {
+        MenuItems.style.maxHeight = "200px";
+      }
+      else
+      {
+        MenuItems.style.maxHeight= "0px"      }
+    }
+   </script>
 </body>
 <script src="ecommerce.js"></script>
-
+  
 </html>

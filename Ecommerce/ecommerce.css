@@ -25,13 +25,16 @@
   --shadow-dark: #0d0d0d;
 }
 body{
-  background: radial-gradient(var(--color-background1),#d6feff);
+  background: radial-gradient(var(--color-welcome1),#d6feff);
+ 
 }
 .header{
   background: radial-gradient(var(--color-welcome1),#d6feff);
+  padding-bottom: 100px;
 }
 .header .row{
   margin-top: 70px ;
+  margin-right: 0;
 }
 /* body{
   font-family: Roboto, Arial;
@@ -68,6 +71,11 @@ nav{
 nav ul{
   display: inline-block;
   list-style-type: none;
+ 
+}
+.menu-icon{
+  background: none;
+  border: none;
 }
 .cart-box{
   display: flex;
@@ -83,9 +91,29 @@ nav ul{
    border: solid 1px;
    border-radius: 10px;
    padding: 3px;
-
+}
+.cart-tooltip {
+  position: absolute;
+  bottom: 120%;
+  left: 50%;
+  height: 20px;
+  width: 50px;
+  text-align: center;
+  transform: translateX(-35%);
+  color: #2c2727;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
 }
 
+.cart-box:hover .cart-tooltip,
+.cart-box:focus-within .cart-tooltip {
+  opacity: 1;
+}
 .cartbtn{
 background: none;
   /*border: solid 1px;
@@ -154,7 +182,7 @@ min-width: 300px;
 }
 .box-shoe2{
   position: absolute;
-  top: 43%;
+  top:47%;
   left: 75%;
 
 }
@@ -332,6 +360,45 @@ ul{
 .app-logo{
   margin-top: 20px;
 }
-.app-logo img{
+.icon{
   width: 50px;
+}
+.footer hr{
+ border: none;
+ background: #b5b5b5;
+ height: 1px;
+ margin: 20px 0;
+}
+.copyright{
+  text-align: center;
+}
+@media only screen and (max-width: 800px){
+  nav ul{
+    position: absolute;
+    top: 70px;
+    left: 0;
+    background: var(--color-welcome1);
+    width: 100%;
+    overflow: hidden;
+    transition: max-height 0.5s;
+  }
+nav ul li{
+  display: block;
+  margin-left: 25px;
+  margin-top: 10px;
+  margin-bottom: 10px;
+}}
+.menu-icon{
+  width: 30px;
+  margin-right: 10px;
+  display: block;
+  cursor: pointer;
+}
+@media only screen and (max-width: 800px){
+  .row{
+    text-align: center;
+  }
+  .col-2, .col-3, .col-4{
+    flex-basis: 100%;
+  }
 }
