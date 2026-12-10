@@ -1,193 +1,207 @@
 <!DOCTYPE html>
 <html>
-  <head>
-    <title>
-      To-Do-list
-    </title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital@0;1&family=Roboto:ital,wght@0,400;1,500&display=swap" rel="stylesheet">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:ital@0;1&family=Roboto:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;1,600&family=Roboto:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;1,700&family=Roboto:ital,wght@0,500;1,500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="todolist.css">
-  </head>
-  <body>
+
+<head>
+  <title>
+    To-Do-list
+  </title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital@0;1&family=Roboto:ital,wght@0,400;1,500&display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital@0;1&family=Roboto:ital,wght@0,500;1,500&display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,600;1,600&family=Roboto:ital,wght@0,500;1,500&display=swap"
+    rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;1,700&family=Roboto:ital,wght@0,500;1,500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="todolist.css">
+</head>
+
+<body>
   <div class="sign-logincontainer">
-   <section class="login-view">
-  <div class="login-cont">
-      <div class="form-container">
+    <section class="login-view">
+      <div class="login-cont">
+        <div class="form-container">
 
-   <div class="form-header">
-  <p> Please enter your details </p>
-    <h1> Welcome Back </h1>
-    </div>
-  <div class="cancel-box">
-    <button class="cancel-icon">
-       <img src="Icons/cancelicon.png" alt="cancelicon" class="x-img">
-    </button>
-  </div>
-  <form class="form-box">
-    <div class="input-group">
-      <input type="email" id="email" class="input-field" placeholder=" " required>
-      <label for="email" class="floating-label">Email address</label>
-    </div> 
-    <div class="input-group">
-      <input type="password" id="password" class="input-field" placeholder=" " required>
-      <label for="password" class="floating-label">Password</label>
-    </div> 
-    <div class="checkbox-group">
-    <div class="form-col remember-me"> <input type="checkbox" id="remember-me-checkbox" class="checkbox-field"><label for="remember-me-checkbox">Remember me</label> 
-    </div>
-    <div class="form-col"> <a href="#" class="rem-link"> Forgot password?</a>
-    </div>
-    </div>
-    <div class="sigin-sigup-div">
-      <button type="submit" class="signinbtn">Sign in    
-    </button>
-    </div>
-  </form>
-  <div class="form-divider">
-    <p>Or</p>
-  </div>
-  <div class="form-bottom">
-    <div class="form-social">
-      <button class="form-btn form-btn--social"> 
-        <img src="thumbnails/google-icon.png" class="btn-icon" alt="social-icon"></button>
-        <button class="form-btn form-btn--social"> 
-          <img src="thumbnails/Appleicon-nobg.png" class="btn-icon" alt="social-icon"></button>
-          <button class="form-btn form-btn--social"> 
-            <img src="thumbnails/facebookicon.webp" class="btn-icon" alt="social-icon"></button>
-    </div>
-    <p>Don't have an account? <a href="#" class="form-link go-to-signup">Sign up</a> </p>
-  </div>
-</div>
-  </div>
-  <div class="sign-cont">
-  <div class="form-container">
-
-<div class="form-header">
-  <p> Please enter your details </p>
-    <h1> Welcome </h1>
-</div>
-    <div class="cancel-box">
-      <button class="cancel-icon"> <img src="Icons/cancelicon.png" alt="cancelicon" class="x-img">
-      </button>
-    </div>
-  <form class="form-box">
-    <div class="input-group">
-      <input type="fullname" id="fullname" class="input-field" placeholder=" " required>
-      <label for="fullname" class="floating-label">Full name</label>
-    </div>
-    <div class="input-group">
-      <input type="email" id="email" class="input-field" placeholder=" " required>
-      <label for="email" class="floating-label">Email address</label>
-    </div> 
-      
-    <div class="input-group">
-      <input type="password" id="password" class="input-field" placeholder=" " required>
-      <label for="password" class="floating-label">Password</label>
-    </div> 
-    
-    <div class="sigin-sigup-div">
-      <button type="submit" class="signupbtn">Sign up   
-    </button>
-    </div>
-  </form>
-  <div class="form-divider">
-    <p>Or</p>
-  </div>
-  <div class="form-bottom">
-    <div class="form-social">
-      <button class="form-btn form-btn--social"> 
-        <img src="thumbnails/google-icon.png" class="btn-icon" alt="social-icon"></button>
-        <button class="form-btn form-btn--social"> 
-          <img src="thumbnails/Appleicon-nobg.png" class="btn-icon" alt="social-icon"></button>
-          <button class="form-btn form-btn--social"> 
-            <img src="thumbnails/facebookicon.webp" class="btn-icon" alt="social-icon"></button>
-    </div>
-    <p>Have an account? <a href="#" class="s-form-link" id="s-form-link">Sign in</a> </p>
-  </div>
-</div>
-</div>
- </section>
-  </div>
-  
-    <div class="todolist-view">
-  <section class="welcome-scr" id="welcome-screen">
-    <header class="landingpage-header">
-      <div class="greetings">
-        <p class="date-text"></p>
-      <h1 class="welcome-txt"></h1>
-      </div>
-   
-      <div class="login-theme">
-        <div class="login-theme-cont">
-            <div class="wel-login">
-     <button class="login-btn">
-        Login
-    </button>
-     </div> 
-      <div class="theme">
-          <span class="theme-label"></span><p class="theme-tooltip" > Theme</p>
-            <label class="toggle">
-      <input type="checkbox">
-      <div class="track"></div>
-      <div class="thumb"></div>
-      </label>
-      </div>
-        </div>
-     
-      <div class="login-user">
-         <img src="" alt="" class="user-image">
-          <span class="user-tooltip"></span>
-         <p class="username"></p>
-      </div>
-   </div>
-   
-          </header>
-          <main>
-            <p class="note">
-            Somewhere to keep your days 👌, no account needed, nothing to sync, just what you type in. </p>
-
-            <img src="thumbnails/todopiechatbg.png" alt="piechat" class="piechatimg">
-          </main>
-          <footer>
-                <button type="button" class="continue-btn">
-              Continue...
+          <div class="form-header">
+            <p> Please enter your details </p>
+            <h1> Welcome Back </h1>
+          </div>
+          <div class="cancel-box">
+            <button class="cancel-icon">
+              <img src="Icons/cancelicon.png" alt="cancelicon" class="x-img">
             </button>
-          </footer>
-        </section>
-    </div>
-    <div class="organize">
-        <section class="organize-scr" id="organize-scr">
-           <header class="work-header">
-      <div class="work-title-box">
-        <p class="work-title">Organize</p>
-        <p class="work-subtitle">Your tasks</p>
+          </div>
+          <form class="form-box">
+            <div class="input-group">
+              <input type="email" id="email" class="input-field" placeholder=" " required>
+              <label for="email" class="floating-label">Email address</label>
+            </div>
+            <div class="input-group">
+              <input type="password" id="password" class="input-field" placeholder=" " required>
+              <label for="password" class="floating-label">Password</label>
+            </div>
+            <div class="checkbox-group">
+              <div class="form-col remember-me"> <input type="checkbox" id="remember-me-checkbox"
+                  class="checkbox-field"><label for="remember-me-checkbox">Remember me</label>
+              </div>
+              <div class="form-col"> <a href="#" class="rem-link"> Forgot password?</a>
+              </div>
+            </div>
+            <div class="sigin-sigup-div">
+              <button type="submit" class="signinbtn">Sign in
+              </button>
+            </div>
+          </form>
+          <div class="form-divider">
+            <p>Or</p>
+          </div>
+          <div class="form-bottom">
+            <div class="form-social">
+              <button class="form-btn form-btn--social">
+                <img src="thumbnails/google-icon.png" class="btn-icon" alt="social-icon"></button>
+              <button class="form-btn form-btn--social">
+                <img src="thumbnails/Appleicon-nobg.png" class="btn-icon" alt="social-icon"></button>
+              <button class="form-btn form-btn--social">
+                <img src="thumbnails/facebookicon.webp" class="btn-icon" alt="social-icon"></button>
+            </div>
+            <p>Don't have an account? <a href="#" class="form-link go-to-signup">Sign up</a> </p>
+          </div>
+        </div>
       </div>
-      <div>
-        <img src="thumbnails/todopiechatbg.png" alt="piechatpic" class="org-bg">
-        <div class="greetings" style="position: absolute; top: 2%; left: 70%;">
+      <div class="sign-cont">
+        <div class="form-container">
+
+          <div class="form-header">
+            <p> Please enter your details </p>
+            <h1> Welcome </h1>
+          </div>
+          <div class="cancel-box">
+            <button class="cancel-icon"> <img src="Icons/cancelicon.png" alt="cancelicon" class="x-img">
+            </button>
+          </div>
+          <form class="form-box">
+            <div class="input-group">
+              <input type="fullname" id="fullname" class="input-field" placeholder=" " required>
+              <label for="fullname" class="floating-label">Full name</label>
+            </div>
+            <div class="input-group">
+              <input type="email" id="email" class="input-field" placeholder=" " required>
+              <label for="email" class="floating-label">Email address</label>
+            </div>
+
+            <div class="input-group">
+              <input type="password" id="password" class="input-field" placeholder=" " required>
+              <label for="password" class="floating-label">Password</label>
+            </div>
+
+            <div class="sigin-sigup-div">
+              <button type="submit" class="signupbtn">Sign up
+              </button>
+            </div>
+          </form>
+          <div class="form-divider">
+            <p>Or</p>
+          </div>
+          <div class="form-bottom">
+            <div class="form-social">
+              <button class="form-btn form-btn--social">
+                <img src="thumbnails/google-icon.png" class="btn-icon" alt="social-icon"></button>
+              <button class="form-btn form-btn--social">
+                <img src="thumbnails/Appleicon-nobg.png" class="btn-icon" alt="social-icon"></button>
+              <button class="form-btn form-btn--social">
+                <img src="thumbnails/facebookicon.webp" class="btn-icon" alt="social-icon"></button>
+            </div>
+            <p>Have an account? <a href="#" class="s-form-link" id="s-form-link">Sign in</a> </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <div class="todolist-view">
+    <section class="welcome-scr" id="welcome-screen">
+      <header class="landingpage-header">
+        <div class="greetings">
           <p class="date-text"></p>
           <h1 class="welcome-txt"></h1>
-            <div class="login-user">
-         <img src="" alt="" class="user-image">
-          <span class="user-tooltip"></span>
-         <p class="username"></p>
-      </div>
         </div>
-      </div>
-      <div class="theme1">
-            <span class="theme-label"></span> <p class="theme-tooltip" > Theme</p>
-    <label class="toggle">
-      <input type="checkbox">
-      <div class="track"></div>
-      <div class="thumb"></div>
-    </label>
-   </div>  
-    </header>
+
+        <div class="login-theme">
+          <div class="login-theme-cont">
+            <div class="wel-login">
+              <button class="login-btn">
+                Login
+              </button>
+              <button class="logout-btn">Log out</button>
+            </div>
+            <div class="theme">
+              <span class="theme-label"></span>
+              <p class="theme-tooltip"> Theme</p>
+              <label class="toggle">
+                <input type="checkbox">
+                <div class="track"></div>
+                <div class="thumb"></div>
+              </label>
+            </div>
+          </div>
+
+          <div class="login-user">
+            <img src="" alt="" class="user-image">
+            <span class="user-tooltip"></span>
+            <p class="username"></p>
+          </div>
+        </div>
+
+      </header>
+      <main>
+        <p class="note">
+          Somewhere to keep your days 👌, no account needed, nothing to sync, just what you type in. </p>
+
+        <img src="thumbnails/todopiechatbg.png" alt="piechat" class="piechatimg">
+      </main>
+      <footer>
+        <button type="button" class="continue-btn">
+          Continue...
+        </button>
+      </footer>
+    </section>
+  </div>
+  <div class="organize">
+    <section class="organize-scr" id="organize-scr">
+      <header class="work-header">
+        <div class="work-title-box">
+          <p class="work-title">Organize</p>
+          <p class="work-subtitle">Your tasks</p>
+        </div>
+        <div>
+          <img src="thumbnails/todopiechatbg.png" alt="piechatpic" class="org-bg">
+          <div class="greetings" style="position: absolute; top: 2%; left: 60%;">
+            <p class="date-text"></p>
+            <h1 class="welcome-txt"></h1>
+            <div class="login-user">
+              <img src="" alt="" class="user-image">
+              <span class="user-tooltip"></span>
+              <p class="username"></p>
+            </div>
+          </div>
+        </div>
+        <div class="theme1">
+          <span class="theme-label"></span>
+          <p class="theme-tooltip"> Theme</p>
+          <label class="toggle">
+            <input type="checkbox">
+            <div class="track"></div>
+            <div class="thumb"></div>
+          </label>
+        </div>
+      </header>
       <!-- <header class="org-header">
        
         <div class="org-box">
@@ -215,40 +229,40 @@
  
    </div> 
  </header> -->
-    <div class="org-home">
-      <button class="home-btn">
-      <img src="Icons/homeicon.png" alt="home-icon" class="home-icon"> </button> 
-      <p class="task-txt">All Tasks</p> 
-      <p class="task-total">12</p>
-    </div>
-  <main class="m-org">
-   
-    <div class="work-box nav-btn" data-target="workscreen">
-      <img src="Icons/waffle-icon.svg" alt="waffle-icon"> 
-      <p>
-        Work
-      </p>
-    </div>
-    <div class="personal-box nav-btn" data-target="personalscreen">
-      <img src="Icons/heartshape.png" alt="heartshape-icon"> 
-      <p>
-        Personal
-      </p>
-    </div>
-    <div class="errands-box nav-btn" data-target="errandscreen">
-      <img src="Icons/cart-icon.png" alt="cart-icon"> 
-      <p>
-        Errands
-      </p>
-    </div>
-    <div class="health-box nav-btn" data-target="healthscreen">
-      <img src="Icons/healthicon.png" alt="healthicon"> 
-      <p>
-        Health
-      </p>
-    </div>
-  </main>
-  <!-- <footer>
+      <div class="org-home">
+        <button class="home-btn">
+          <img src="Icons/homeicon.png" alt="home-icon" class="home-icon"> </button>
+        <p class="task-txt">All Tasks</p>
+        <p class="task-countall"></p>
+      </div>
+      <main class="m-org">
+
+        <div class="work-box nav-btn" data-target="workscreen">
+          <img src="Icons/waffle-icon.svg" alt="waffle-icon">
+          <p>
+            Work
+          </p>
+        </div>
+        <div class="personal-box nav-btn" data-target="personalscreen">
+          <img src="Icons/heartshape.png" alt="heartshape-icon">
+          <p>
+            Personal
+          </p>
+        </div>
+        <div class="errands-box nav-btn" data-target="errandscreen">
+          <img src="Icons/cart-icon.png" alt="cart-icon">
+          <p>
+            Errands
+          </p>
+        </div>
+        <div class="health-box nav-btn" data-target="healthscreen">
+          <img src="Icons/healthicon.png" alt="healthicon">
+          <p>
+            Health
+          </p>
+        </div>
+      </main>
+      <!-- <footer>
      
          <div class="login-user">
           <p class="profile-title">Profile</p>
@@ -258,353 +272,363 @@
       </div>
       
   </footer> -->
-</section>
-    </div>
-    
-    <div class="workscreen">
-  <section class="work-scr" id="work-scr">
-    <header class="work-header">
-      <img src="Icons/backarrow.png" alt="backarrow" class="backarrow">
-      <div class="work-title-box">
-        <p class="work-title">Organize work plan</p>
-        <p class="work-subtitle">Work schedules</p>
-      </div>
-      <div>
-        <img src="thumbnails/todopiechatbg.png" alt="piechatpic" class="org-bg">
-        <div class="greetings" style="position: absolute; top: 2%; left: 70%;">
-          <p class="date-text"></p>
-          <h1 class="welcome-txt"></h1>
-           <div class="login-user">
-         <img src="" alt="" class="user-image">
-          <span class="user-tooltip"></span>
-         <p class="username"></p>
-      </div>
+    </section>
+  </div>
+
+  <div class="workscreen">
+    <section class="work-scr" id="work-scr">
+      <header class="work-header">
+        <img src="Icons/backarrow.png" alt="backarrow" class="backarrow">
+        <div class="work-title-box">
+          <p class="work-title">Organize work plan</p>
+          <p class="work-subtitle">Work schedules</p>
         </div>
-      </div>
-       <div class="theme1">
-            <span class="theme-label"></span> <p class="theme-tooltip" > Theme</p>
-              <label class="toggle">
-      <input type="checkbox">
-      <div class="track"></div>
-      <div class="thumb"></div>
-    </label>
-   </div> 
-    </header>
-
-    <div class="work-home">
-     <div class="work-home-icon">
-       <button class="home-btn">
-        <img src="Icons/homeicon.png" alt="home-icon" class="wkhome-icon">
-      </button>
-     </div> 
-      <div class="task-txt-box">
-        <p class="task-txt">Work Tasks </p>
-        <img class="work-task-icon" src="Icons/waffle-icon.svg" alt="">
-      </div>
-     <div>
-       <p class="task-total">12</p>
-     </div> 
-    </div>
-
-    <main class="m-work" data-category="work">
-      <!-- <div class="task-list"></div> -->
-      <div
-      ><div class="task-list"></div>
-    </div>
-      
-    
-
-       <button class="add-btn">
-           <img src="Icons/Add_icon.png" alt="Addicon" class="add-icon">
-       </button> 
-      <div class="add-task-modal" >
-  <form class="add-task-form">
-    <textarea placeholder="Task name" class="task-name-input" required></textarea>
-    <input type="date" class="task-date-input" required>
-    <div class="submit-cancel">
-       <button type="submit" class="task-submit-btn">Add Task</button>
-    <button type="button" class="close-modal">Cancel</button>
-    </div> 
-  </form>
-  </div>
-    </main>
-   <footer>
-  <div class="nav-btn" data-target="workscreen">
-    <img src="Icons/waffle-icon.svg" alt="waffle-icon">
-    <p>Work</p>
-  </div>
-  <div class="nav-btn" data-target="personalscreen">
-    <img src="Icons/heartshape.png" alt="heartshape-icon">
-    <p>Personal</p>
-  </div>
-  <div class="nav-btn" data-target="errandscreen">
-    <img src="Icons/cart-icon.png" alt="cart-icon">
-    <p>Errands</p>
-  </div>
-  <div class="nav-btn" data-target="healthscreen">
-    <img src="Icons/healthicon.png" alt="healthicon">
-    <p>Health</p>
-  </div>
-</footer>
-  </section>
-</div>
-    
-   <div class="personalscreen">
-  <section class="personal-scr" id="personal-scr">
-    <header class="personal-header">
-      <img src="Icons/backarrow.png" alt="backarrow" class="backarrow">
-      <div class="personal-title-box">
-        <p class="personal-title">Personalize work plan</p>
-        <p class="personal-subtitle">Personal schedules</p>
-      </div>
-      <div>
-        <img src="thumbnails/todopiechatbg.png" alt="piechatpic" class="org-bg">
-        <div class="greetings" style="position: absolute; top: 2%; left: 70%;">
-          <p class="date-text"></p>
-          <h1 class="welcome-txt"></h1>
+        <div>
+          <img src="thumbnails/todopiechatbg.png" alt="piechatpic" class="org-bg">
+          <div class="task-greetings" style="position: absolute; top: 2%; left: 70%;">
+            <p class="date-text"></p>
+            <h1 class="welcome-txt"></h1>
             <div class="login-user">
-         <img src="" alt="" class="user-image">
-          <span class="user-tooltip"></span>
-         <p class="username"></p>
-      </div>
+              <img src="" alt="" class="user-image">
+              <span class="user-tooltip"></span>
+              <p class="username"></p>
+            </div>
+          </div>
+        </div>
+        <div class="theme1">
+          <span class="theme-label"></span>
+          <p class="theme-tooltip"> Theme</p>
+          <label class="toggle">
+            <input type="checkbox">
+            <div class="track"></div>
+            <div class="thumb"></div>
+          </label>
+        </div>
+      </header>
+
+      <div class="work-home">
+        <div class="work-home-icon">
+          <button class="home-btn">
+            <img src="Icons/homeicon.png" alt="home-icon" class="wkhome-icon">
+          </button>
+        </div>
+        <div class="task-txt-box">
+          <p class="task-txt">Work Tasks </p>
+          <img class="work-task-icon" src="Icons/waffle-icon.svg" alt="">
+        </div>
+        <div>
+          <p class="task-count"></p>
         </div>
       </div>
-       <div class="theme1">
-              <span class="theme-label"></span> <p class="theme-tooltip" > Theme</p>
-               <label class="toggle">
-      <input type="checkbox">
-      <div class="track"></div>
-      <div class="thumb"></div>
-    </label>
-            </div> 
-    </header>
 
-    <div class="personal-home">
-     <div class="personal-home-icon">
-       <button class="home-btn">
-        <img src="Icons/homeicon.png" alt="home-icon" class="perhome-icon">
-      </button>
-     </div> 
-      <div class="task-txt-box">
-        <p class="task-txt">Personal Tasks </p>
-        <img class="personal-task-icon" src="Icons/heartshape.png" alt="">
-      </div>
-     <div>
-       <p class="task-total">12</p>
-     </div> 
-    </div>
-
-     <main class="m-personal" data-category="personal">
-      <div class="task-list"></div>
-    
-
-      <button class="add-btn">
-         <img src="Icons/Add_icon.png" alt="Addicon" class="add-icon">
-      </button>
-      <div class="add-task-modal" >
-  <form class="add-task-form">
-    <textarea placeholder="Task name" class="task-name-input" required></textarea>
-    <input type="date" class="task-date-input" required>
-   <div class="submit-cancel">
-     <button type="submit" class="task-submit-btn">Add Task</button>
-    <button type="button" class="close-modal">Cancel</button>
-   </div> 
-  </form>
-</div>
-    </main>
-     <footer>
-  <div class="nav-btn" data-target="workscreen">
-    <img src="Icons/waffle-icon.svg" alt="waffle-icon">
-    <p>Work</p>
-  </div>
-  <div class="nav-btn" data-target="personalscreen">
-    <img src="Icons/heartshape.png" alt="heartshape-icon">
-    <p>Personal</p>
-  </div>
-  <div class="nav-btn" data-target="errandscreen">
-    <img src="Icons/cart-icon.png" alt="cart-icon">
-    <p>Errands</p>
-  </div>
-  <div class="nav-btn" data-target="healthscreen">
-    <img src="Icons/healthicon.png" alt="healthicon">
-    <p>Health</p>
-  </div>
-</footer>
-  </section>
-</div>
-
-   <div class="errandscreen">
-  <section class="errands-scr" id="errands-scr">
-    <header class="errands-header">
-      <img src="Icons/backarrow.png" alt="backarrow" class="backarrow">
-      <div class="errands-title-box">
-        <p class="errand-title">Target your errands</p>
-        <p class="errand-subtitle">Errand schedules</p>
-      </div>
-      <div>
-        <img src="thumbnails/todopiechatbg.png" alt="piechatpic" class="org-bg">
-        <div class="greetings" style="position: absolute; top: 2%; left: 70%;">
-          <p class="date-text"></p>
-          <h1 class="welcome-txt"></h1>
-            <div class="login-user">
-         <img src="" alt="" class="user-image">
-          <span class="user-tooltip"></span>
-         <p class="username"></p>
-      </div>
+      <main class="m-work" data-category="work">
+        <!-- <div class="task-list"></div> -->
+        <div>
+          <div class="task-list"></div>
         </div>
-      </div>
-       <div class="theme1">
-            <span class="theme-label"></span> 
-            <p class="theme-tooltip" > Theme</p>
-              <label class="toggle">
-      <input type="checkbox">
-      <div class="track"></div>
-      <div class="thumb"></div>
-    </label>
-     
-            </div> 
-    </header>
-
-    <div class="errands-home">
-     <div class="errands-home-icon">
-       <button class="home-btn">
-        <img src="Icons/homeicon.png" alt="home-icon" class="errhome-icon">
-      </button>
-     </div> 
-      <div class="task-txt-box">
-        <p class="task-txt">Errand Tasks </p>
-        <img class="errands-task-icon" src="Icons/cart-icon.png" alt="">
-      </div>
-     <div>
-       <p class="task-total">12</p>
-     </div> 
-    </div>
-
-    <main class="m-errands" data-category="errands">
-      <div class="task-list"></div>
-    
-
         <button class="add-btn">
-         <img src="Icons/Add_icon.png" alt="Addicon" class="add-icon">
-      </button>
-      <div class="add-task-modal">
-  <form class="add-task-form">
-    <textarea placeholder="Task name" class="task-name-input" required></textarea>
-    <input type="date" class="task-date-input" required>
-    <div class="submit-cancel">
-     <button type="submit" class="task-submit-btn">Add Task</button>
-    <button type="button" class="close-modal">Cancel</button>
-   </div> 
-  </form>
+          <img src="Icons/Add_icon.png" alt="Addicon" class="add-icon">
+        </button>
+        <div class="add-task-modal">
+          <form class="add-task-form">
+            <textarea placeholder="Task name" class="task-name-input" required></textarea>
+            <input type="date" class="task-date-input" required>
+            <div class="submit-cancel">
+              <button type="submit" class="task-submit-btn">Add Task</button>
+              <button type="button" class="close-modal">Cancel</button>
+              <button type="button" class="delete-task-btn">
+                <img src="Icons/deleteicon.png" alt="" class="deleteicon">
+              </button>
+            </div>
+          </form>
+        </div>
+      </main>
+      <footer>
+        <div class="nav-btn" data-target="workscreen">
+          <img src="Icons/waffle-icon.svg" alt="waffle-icon">
+          <p>Work</p>
+        </div>
+        <div class="nav-btn" data-target="personalscreen">
+          <img src="Icons/heartshape.png" alt="heartshape-icon">
+          <p>Personal</p>
+        </div>
+        <div class="nav-btn" data-target="errandscreen">
+          <img src="Icons/cart-icon.png" alt="cart-icon">
+          <p>Errands</p>
+        </div>
+        <div class="nav-btn" data-target="healthscreen">
+          <img src="Icons/healthicon.png" alt="healthicon">
+          <p>Health</p>
+        </div>
+      </footer>
+    </section>
   </div>
-    </main>
-    <footer>
-  <div class="nav-btn" data-target="workscreen">
-    <img src="Icons/waffle-icon.svg" alt="waffle-icon">
-    <p>Work</p>
+
+  <div class="personalscreen">
+    <section class="personal-scr" id="personal-scr">
+      <header class="personal-header">
+        <img src="Icons/backarrow.png" alt="backarrow" class="backarrow">
+        <div class="personal-title-box">
+          <p class="personal-title">Personalize work plan</p>
+          <p class="personal-subtitle">Personal schedules</p>
+        </div>
+        <div>
+          <img src="thumbnails/todopiechatbg.png" alt="piechatpic" class="org-bg">
+          <div class="task-greetings" style="position: absolute; top: 2%; left: 70%;">
+            <p class="date-text"></p>
+            <h1 class="welcome-txt"></h1>
+            <div class="login-user">
+              <img src="" alt="" class="user-image">
+              <span class="user-tooltip"></span>
+              <p class="username"></p>
+            </div>
+          </div>
+        </div>
+        <div class="theme1">
+          <span class="theme-label"></span>
+          <p class="theme-tooltip"> Theme</p>
+          <label class="toggle">
+            <input type="checkbox">
+            <div class="track"></div>
+            <div class="thumb"></div>
+          </label>
+        </div>
+      </header>
+
+      <div class="personal-home">
+        <div class="personal-home-icon">
+          <button class="home-btn">
+            <img src="Icons/homeicon.png" alt="home-icon" class="perhome-icon">
+          </button>
+        </div>
+        <div class="task-txt-box">
+          <p class="task-txt">Personal Tasks </p>
+          <img class="personal-task-icon" src="Icons/heartshape.png" alt="">
+        </div>
+        <div>
+          <p class="task-count"></p>
+        </div>
+      </div>
+
+      <main class="m-personal" data-category="personal">
+        <div>
+          <div class="task-list"></div>
+        </div>
+        <button class="add-btn">
+          <img src="Icons/Add_icon.png" alt="Addicon" class="add-icon">
+        </button>
+        <div class="add-task-modal">
+          <form class="add-task-form">
+            <textarea placeholder="Task name" class="task-name-input" required></textarea>
+            <input type="date" class="task-date-input" required>
+            <div class="submit-cancel">
+              <button type="submit" class="task-submit-btn">Add Task</button>
+              <button type="button" class="close-modal">Cancel</button>
+              <button type="button" class="delete-task-btn">
+                <img src="Icons/deleteicon.png" alt="" class="deleteicon">
+              </button>
+            </div>
+          </form>
+        </div>
+      </main>
+      <footer>
+        <div class="nav-btn" data-target="workscreen">
+          <img src="Icons/waffle-icon.svg" alt="waffle-icon">
+          <p>Work</p>
+        </div>
+        <div class="nav-btn" data-target="personalscreen">
+          <img src="Icons/heartshape.png" alt="heartshape-icon">
+          <p>Personal</p>
+        </div>
+        <div class="nav-btn" data-target="errandscreen">
+          <img src="Icons/cart-icon.png" alt="cart-icon">
+          <p>Errands</p>
+        </div>
+        <div class="nav-btn" data-target="healthscreen">
+          <img src="Icons/healthicon.png" alt="healthicon">
+          <p>Health</p>
+        </div>
+      </footer>
+    </section>
   </div>
-  <div class="nav-btn" data-target="personalscreen">
-    <img src="Icons/heartshape.png" alt="heartshape-icon">
-    <p>Personal</p>
+
+  <div class="errandscreen">
+    <section class="errands-scr" id="errands-scr">
+      <header class="errands-header">
+        <img src="Icons/backarrow.png" alt="backarrow" class="backarrow">
+        <div class="errands-title-box">
+          <p class="errand-title">Target your errands</p>
+          <p class="errand-subtitle">Errand schedules</p>
+        </div>
+        <div>
+          <img src="thumbnails/todopiechatbg.png" alt="piechatpic" class="org-bg">
+          <div class="task-greetings" style="position: absolute; top: 2%; left: 70%;">
+            <p class="date-text"></p>
+            <h1 class="welcome-txt"></h1>
+            <div class="login-user">
+              <img src="" alt="" class="user-image">
+              <span class="user-tooltip"></span>
+              <p class="username"></p>
+            </div>
+          </div>
+        </div>
+        <div class="theme1">
+          <span class="theme-label"></span>
+          <p class="theme-tooltip"> Theme</p>
+          <label class="toggle">
+            <input type="checkbox">
+            <div class="track"></div>
+            <div class="thumb"></div>
+          </label>
+        </div>
+      </header>
+
+      <div class="errands-home">
+        <div class="errands-home-icon">
+          <button class="home-btn">
+            <img src="Icons/homeicon.png" alt="home-icon" class="errhome-icon">
+          </button>
+        </div>
+        <div class="task-txt-box">
+          <p class="task-txt">Errand Tasks </p>
+          <img class="errands-task-icon" src="Icons/cart-icon.png" alt="">
+        </div>
+        <div>
+          <p class="task-count"></p>
+        </div>
+      </div>
+
+      <main class="m-errands" data-category="errands">
+        <div>
+          <div class="task-list"></div>
+        </div>
+        <button class="add-btn">
+          <img src="Icons/Add_icon.png" alt="Addicon" class="add-icon">
+        </button>
+        <div class="add-task-modal">
+          <form class="add-task-form">
+            <textarea placeholder="Task name" class="task-name-input" required></textarea>
+            <input type="date" class="task-date-input" required>
+            <div class="submit-cancel">
+              <button type="submit" class="task-submit-btn">Add Task</button>
+              <button type="button" class="close-modal">Cancel</button>
+              <button type="button" class="delete-task-btn">
+                <img src="Icons/deleteicon.png" alt="" class="deleteicon">
+              </button>
+            </div>
+          </form>
+        </div>
+      </main>
+      <footer>
+        <div class="nav-btn" data-target="workscreen">
+          <img src="Icons/waffle-icon.svg" alt="waffle-icon">
+          <p>Work</p>
+        </div>
+        <div class="nav-btn" data-target="personalscreen">
+          <img src="Icons/heartshape.png" alt="heartshape-icon">
+          <p>Personal</p>
+        </div>
+        <div class="nav-btn" data-target="errandscreen">
+          <img src="Icons/cart-icon.png" alt="cart-icon">
+          <p>Errands</p>
+        </div>
+        <div class="nav-btn" data-target="healthscreen">
+          <img src="Icons/healthicon.png" alt="healthicon">
+          <p>Health</p>
+        </div>
+      </footer>
+    </section>
   </div>
-  <div class="nav-btn" data-target="errandscreen">
-    <img src="Icons/cart-icon.png" alt="cart-icon">
-    <p>Errands</p>
-  </div>
-  <div class="nav-btn" data-target="healthscreen">
-    <img src="Icons/healthicon.png" alt="healthicon">
-    <p>Health</p>
-  </div>
-</footer>
-  </section>
-</div>
 
   <div class="healthscreen">
-  <section class="health-scr" id="health-scr">
-    <header class="health-header">
-      <img src="Icons/backarrow.png" alt="backarrow" class="backarrow">
-      <div class="health-title-box">
-        <p class="health-title">Prioritize health needs</p>
-        <p class="health-subtitle">Health schedules</p>
-      </div>
-      <div>
-        <img src="thumbnails/todopiechatbg.png" alt="piechatpic" class="org-bg">
-        <div class="greetings" style="position: absolute; top: 2%; left: 70%;">
-          <p class="date-text"></p>
-          <h1 class="welcome-txt"></h1>
+    <section class="health-scr" id="health-scr">
+      <header class="health-header">
+        <img src="Icons/backarrow.png" alt="backarrow" class="backarrow">
+        <div class="health-title-box">
+          <p class="health-title">Prioritize health needs</p>
+          <p class="health-subtitle">Health schedules</p>
+        </div>
+        <div>
+          <img src="thumbnails/todopiechatbg.png" alt="piechatpic" class="org-bg">
+          <div class="task-greetings" style="position: absolute; top: 2%; left: 64%;">
+            <p class="date-text"></p>
+            <h1 class="welcome-txt"></h1>
             <div class="login-user">
-         <img src="" alt="" class="user-image">
-          <span class="user-tooltip"></span>
-         <p class="username"></p>
-      </div>
+              <img src="" alt="" class="user-image">
+              <span class="user-tooltip"></span>
+              <p class="username"></p>
+            </div>
+          </div>
+        </div>
+        <div class="theme1">
+          <span class="theme-label"></span>
+          <p class="theme-tooltip"> Theme</p>
+          <label class="toggle">
+            <input type="checkbox">
+            <div class="track"></div>
+            <div class="thumb"></div>
+          </label>
+
+        </div>
+      </header>
+
+      <div class="health-home">
+        <div class="health-home-icon">
+          <button class="home-btn">
+            <img src="Icons/homeicon.png" alt="home-icon" class="hlthome-icon">
+          </button>
+        </div>
+        <div class="task-txt-box">
+          <p class="task-txt">Health plans/tips </p>
+          <img class="health-task-icon" src="Icons/healthicon.png" alt="">
+        </div>
+        <div>
+          <p class="task-count"></p>
         </div>
       </div>
-       <div class="theme1">
-            <span class="theme-label"></span>
-             <p class="theme-tooltip" > Theme</p>
-              <label class="toggle">
-      <input type="checkbox">
-      <div class="track"></div>
-      <div class="thumb"></div>
-    </label>
-     
-            </div> 
-    </header>
 
-    <div class="health-home">
-     <div class="health-home-icon">
-       <button class="home-btn">
-        <img src="Icons/homeicon.png" alt="home-icon" class="hlthome-icon">
-      </button>
-     </div> 
-      <div class="task-txt-box">
-        <p class="task-txt">Health plans/tips </p>
-        <img class="health-task-icon" src="Icons/healthicon.png" alt="">
-      </div>
-     <div>
-       <p class="task-total">12</p>
-     </div> 
-    </div>
-
-    <main class="m-health" data-category="health">
-      <div class="task-list"></div>
-      
-
-       <button class="add-btn">
-         <img src="Icons/Add_icon.png" alt="Addicon" class="add-icon">
-      </button>
-      <div class="add-task-modal">
-  <form class="add-task-form">
-   <textarea placeholder="Task name" class="task-name-input" required></textarea>
-    <input type="date" class="task-date-input" required>
-    <div class="submit-cancel">
-     <button type="submit" class="task-submit-btn">Add Task</button>
-    <button type="button" class="close-modal">Cancel</button>
-   </div> 
-  </form>
+      <main class="m-health" data-category="health">
+        <div>
+          <div class="task-list"></div>
+        </div>
+        <button class="add-btn">
+          <img src="Icons/Add_icon.png" alt="Addicon" class="add-icon">
+        </button>
+        <div class="add-task-modal">
+          <form class="add-task-form">
+            <textarea placeholder="Task name" class="task-name-input" required></textarea>
+            <input type="date" class="task-date-input" required>
+            <div class="submit-cancel">
+              <button type="submit" class="task-submit-btn">Add Task</button>
+              <button type="button" class="close-modal">Cancel</button>
+              <button type="button" class="delete-task-btn">
+                <img src="Icons/deleteicon.png" alt="" class="deleteicon">
+              </button>
+            </div>
+          </form>
+        </div>
+      </main>
+      <footer>
+        <div class="nav-btn" data-target="workscreen">
+          <img src="Icons/waffle-icon.svg" alt="waffle-icon">
+          <p>Work</p>
+        </div>
+        <div class="nav-btn" data-target="personalscreen">
+          <img src="Icons/heartshape.png" alt="heartshape-icon">
+          <p>Personal</p>
+        </div>
+        <div class="nav-btn" data-target="errandscreen">
+          <img src="Icons/cart-icon.png" alt="cart-icon">
+          <p>Errands</p>
+        </div>
+        <div class="nav-btn" data-target="healthscreen">
+          <img src="Icons/healthicon.png" alt="healthicon">
+          <p>Health</p>
+        </div>
+      </footer>
+    </section>
   </div>
-    </main>
-     <footer>
-  <div class="nav-btn" data-target="workscreen">
-    <img src="Icons/waffle-icon.svg" alt="waffle-icon">
-    <p>Work</p>
-  </div>
-  <div class="nav-btn" data-target="personalscreen">
-    <img src="Icons/heartshape.png" alt="heartshape-icon">
-    <p>Personal</p>
-  </div>
-  <div class="nav-btn" data-target="errandscreen">
-    <img src="Icons/cart-icon.png" alt="cart-icon">
-    <p>Errands</p>
-  </div>
-  <div class="nav-btn" data-target="healthscreen">
-    <img src="Icons/healthicon.png" alt="healthicon">
-    <p>Health</p>
-  </div>
-</footer>
-  </section>
-</div>
-<!-- Firebase (login, sign up, who is signed in) -->
+  <!-- Firebase (login, sign up, who is signed in) -->
   <script type="module" src="auth.js"></script>
   <!-- App logic (screens, theme, tasks) -->
   <script type="module" src="todolist.js"></script>

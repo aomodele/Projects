@@ -3,10 +3,11 @@
    Sections:
    1. Imports and setup
    2. Helpers (friendly errors, tooltip)
-   3. Show who is signed in
+   3. Show who is signed in (and Login / Logout buttons)
    4. Google sign in
    5. Email sign up
    6. Email log in
+   7. Log out
    ===================================================== */
 
 
@@ -20,7 +21,8 @@ import {
   signInWithPopup,
   createUserWithEmailAndPassword,
   signInWithEmailAndPassword,
-  updateProfile
+  updateProfile,
+  signOut
 } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-auth.js";
 import { getFirestore } from "https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js";
 
@@ -58,7 +60,7 @@ function friendlyError(err) {
     'auth/popup-closed-by-user': 'The sign in window was closed before finishing.',
     'auth/unauthorized-domain': 'This address is not authorized in Firebase yet.'
   };
- return messages[err.code] || `Something went wrong (${err.code}).`;
+  return messages[err.code] || `Something went wrong (${err.code}).`;
 }
 
 // Fill the hover tooltip with three styled lines: method, name, email
@@ -102,19 +104,43 @@ onAuthStateChanged(auth, (user) => {
     }
   });
 
-  // Close the login overlay after any successful sign in
-  if (user) overlay.style.display = 'none';
+  // Show Login or Logout depending on who is signed in
+  document.querySelector('.login-btn').style.display = user ? 'none' : 'block';
+  document.querySelector('.logout-btn').style.display = user ? 'flex' : 'none';
+
+  if (user) {
+    // Close the login overlay after any successful sign in
+    overlay.style.display = 'none';
+  } else {
+    // Signed out: go back to the welcome screen
+    document.querySelector('.home-btn').click();
+  }
 });
 
 
 /* ---------- 4. Google sign in ---------- */
 /* The first social button in each form is the Google one */
 
-document.querySelectorAll('.form-btn--social:first-child').forEach(btn => {
-  btn.addEventListener('click', (e) => {
+const googleProvider = new GoogleAuthProvider();
+let googlePopupOpen = false;
+
+document.querySelectorAll('.form-btn--social').forEach(btn => {
+  const isGoogle = btn.querySelector('img')?.getAttribute('src')?.includes('google');
+  if (!isGoogle) return;
+
+  btn.addEventListener('click', async (e) => {
     e.preventDefault();
-    signInWithPopup(auth, new GoogleAuthProvider())
-      .catch(err => alert(friendlyError(err)));
+    if (googlePopupOpen) return; // ignore clicks while a popup is already open
+    googlePopupOpen = true;
+    try {
+      await signInWithPopup(auth, googleProvider);
+    } catch (err) {
+      if (err.code !== 'auth/cancelled-popup-request' && err.code !== 'auth/popup-closed-by-user') {
+        alert(friendlyError(err));
+      }
+    } finally {
+      googlePopupOpen = false;
+    }
   });
 });
 
@@ -147,6 +173,17 @@ document.querySelector('.login-cont .form-box').addEventListener('submit', async
 
   try {
     await signInWithEmailAndPassword(auth, email, password);
+  } catch (err) {
+    alert(friendlyError(err));
+  }
+});
+
+
+/* ---------- 7. Log out ---------- */
+
+document.querySelector('.logout-btn').addEventListener('click', async () => {
+  try {
+    await signOut(auth);
   } catch (err) {
     alert(friendlyError(err));
   }

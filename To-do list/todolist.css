@@ -60,6 +60,10 @@ body{
   background-repeat: no-repeat;
   background-attachment: fixed;
   min-height: 100vh;
+  width: 100%;
+}
+header{
+   width: 100%
 }
 /*login&signin form*/
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,700;1,700&family=Onest:wght@100..900&family=Roboto:ital,wght@0,500;1,500&display=swap');
@@ -341,6 +345,8 @@ padding: 3px;
 .welcome-scr{
   display: grid;
   grid-template-rows: 1fr 650px 1fr;
+  width: 100%;
+  margin: auto 0;
   /* height: 100%; */
   /* background-image: url(thumbnails/todostayorgbg.png); */
   /* background-image: var(--bg-image); */
@@ -351,31 +357,48 @@ padding: 3px;
   /* display: grid;
   grid-template-columns: repeat(3,1fr);
   grid-auto-rows: 50%; */
- gap: 16px;
+ 
   display: flex;
   /* flex-wrap: wrap; */
   flex-direction: column;
   justify-content: flex-start;
   align-items: start;
   /* column-gap: 30px; */
-  width: 160px;
   height: 100px;
   margin-top: 10px;
-  margin-right: 20px;
 }
 .login-theme-cont{
   display: flex;
   flex-direction: row;
   gap: 30px;
 }
+.wel-login{
+  display: flex;
+  height: 28px;
+  width: 130px;
+}
 .login-btn{
   background-color: var(--color-background);
   color: var(--color-welcome1);
-  width: 130%;
+  width: 100px;
   padding: 5px;
   border-radius: 50px;
   border: none;
   font-size: clamp(12px, 2vw, 18px);
+}
+.logout-btn{
+  background-color: var(--color-text1);
+  color: var(--color-text);
+  width: 130px;
+  padding: 5px;
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border: solid 1px var(--color-background);
+  font-size: clamp(12px, 2vw, 18px);
+
 }
 .login-btn:hover{
   background-color: var(--color-background1);
@@ -509,7 +532,8 @@ padding: 3px;
 .personal-scr .login-user,
 .errands-scr .login-user,
 .health-scr .login-user{
-margin-left: 20px;
+margin:10px;
+margin-left: 0;
 }
 
 .user-image{
@@ -665,6 +689,7 @@ footer button:active {
 }
 .organize-scr{
   width: 100%;
+  margin: auto 0;
 }
 .org-header{
   /* display: grid;
@@ -1136,11 +1161,11 @@ border: solid 1px var(--color-text);
 .submit-cancel{
   display: flex;
   flex-direction: row;
-  gap:10px;
+  gap:15px;
   justify-content: center;
   align-items: center;
   background-color: var(--color-welcome1);
-  width: 80%;
+  width: 90%;
   border: solid 1px var(--color-text1);
 }
 .task-submit-btn{
@@ -1166,9 +1191,15 @@ font-size: clamp(12px, 1vw, 14px);
  box-shadow: inset 6px 6px 10px var(--shadow-light);
  border: solid 1px var(--color-text);
  border-radius: 10px;
-  cursor: pointer;
+cursor: pointer;
 }
-
+.deleteicon{
+  width: 20px;
+  color: var(--color-welcome1);
+  background-color: var(--color-background);
+}
+  .delete-task-btn{ border-color: solid 1px rgb(255, 0, 0); 
+}
 .task-txt, .task-total{
    font-size:  clamp(20px, 2vw, 35px);
    font-weight: 500;

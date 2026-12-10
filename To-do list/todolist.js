@@ -146,9 +146,6 @@ themeToggles.forEach(toggle => {
 
 /* ---------- 5. Tasks (localStorage for now) ---------- */
 
-// Load saved tasks, or start with an empty list
-/* ---------- 5. Tasks (localStorage for now) ---------- */
-
 const addBtns = document.querySelectorAll('.add-btn');
 const addModals = document.querySelectorAll('.add-task-modal');
 
@@ -176,7 +173,7 @@ tasks.forEach(t => {
 });
 if (needsSave) saveTasks();
 
-// Redraw every screen's list, one card per task
+// Redraw every screen's list, one card per task, and update the counts
 function renderTasks() {
   document.querySelectorAll('main[data-category]').forEach(main => {
     const category = main.dataset.category;
@@ -208,13 +205,22 @@ function renderTasks() {
 
       list.appendChild(row);
     });
+
+    // Count for this category only, in this screen's own section
+    const countEl = main.closest('section').querySelector('.task-total, .task-count');
+    if (countEl) countEl.textContent = categoryTasks.length;
   });
+
+  // Overall count across every category, shown on the organize screen
+  const allCountEl = document.querySelector('.task-countall');
+  if (allCountEl) allCountEl.textContent = tasks.length;
 }
 
 // Open the modal empty, ready to add
 function openAdd(modal) {
   editingId = null;
   modal.querySelector('.task-submit-btn').textContent = 'Add Task';
+  modal.querySelector('.delete-task-btn').style.display = 'none';
   modal.classList.add('open');
 }
 
@@ -225,6 +231,7 @@ function openEdit(main, task) {
   modal.querySelector('.task-name-input').value = task.name;
   modal.querySelector('.task-date-input').value = task.date;
   modal.querySelector('.task-submit-btn').textContent = 'Save changes';
+  modal.querySelector('.delete-task-btn').style.display = 'inline-block';
   modal.classList.add('open');
 }
 
@@ -278,16 +285,30 @@ document.querySelectorAll('.add-task-form').forEach(form => {
   });
 });
 
+// Delete the task being edited
+document.querySelectorAll('.delete-task-btn').forEach(btn => {
+  btn.addEventListener('click', () => {
+    if (editingId === null) return;
+    if (!confirm('Delete this task?')) return;
+
+    tasks = tasks.filter(t => t.id !== editingId);
+    saveTasks();
+    renderTasks();
+    closeModal(btn.closest('.add-task-modal'));
+  });
+});
+
 // Show saved tasks as soon as the page loads
 renderTasks();
 
 
 /* ---------- 6. Login / sign up overlay ---------- */
 /* Only opens, switches and closes the overlay.
-   The actual sign in / sign up is handled in auth.js. */
+   The actual sign in / sign up / log out is handled in auth.js. */
 
 const signLoginContainer = document.querySelector('.sign-logincontainer');
 const loginBtn = document.querySelector('.login-btn');
+
 const loginFormBox = document.querySelector('.login-cont .form-container');
 const signupFormBox = document.querySelector('.sign-cont .form-container');
 const goToSignup = document.querySelector('.go-to-signup');
